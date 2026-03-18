@@ -1,0 +1,5 @@
+{
+  "name": "EstateFlow Admin",
+  "description": "A comprehensive real estate management panel for admins and brokers with role-based access control.",
+  "requestFramePermissions": []
+}
